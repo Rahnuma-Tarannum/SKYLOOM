@@ -1,0 +1,72 @@
+/* WeatherApp.css */
+.app-root {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  color: #f5f7fa;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Fullscreen background video */
+.bg-video {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+  filter: saturate(1.05) contrast(1.02);
+}
+
+/* Dark scrim for contrast */
+.bg-scrim {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.45) 0%,
+    rgba(0, 0, 0, 0.35) 35%,
+    rgba(0, 0, 0, 0.55) 100%
+  );
+  z-index: -1;
+}
+
+/* Top bar */
+.topbar {
+  position: relative;
+  padding: 16px 24px;
+}
+.brand {
+  margin: 0;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+}
+
+/* Center the content */
+.content {
+  position: relative;
+  min-height: calc(100vh - 120px);
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+/* Stack search + card with spacing */
+.stack {
+  display: grid;
+  gap: 16px;
+  width: min(92vw, 520px);
+}
+
+/* Footer */
+.footer {
+  position: fixed;
+  bottom: 8px;
+  right: 16px;
+  opacity: 0.9;
+}
+
+/* Motion-averse users */
+@media (prefers-reduced-motion: reduce) {
+  .bg-video { display: none; }
+}
